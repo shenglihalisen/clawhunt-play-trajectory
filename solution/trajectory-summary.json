@@ -1,0 +1,20 @@
+{
+  "seed": 20261227,
+  "tag": "v0.3",
+  "rows": 22,
+  "frames_simulated": 220,
+  "items_handled": 10,
+  "final_score": 1155,
+  "final_sat": 90,
+  "scenes": [
+    "S02_SORT",
+    "S03_MATCH"
+  ],
+  "action_types": [
+    "chooseCategory",
+    "chooseClaim"
+  ],
+  "wrong_actions": 2,
+  "three_elements_aligned": true,
+  "elapsed_ms": 1
+}
